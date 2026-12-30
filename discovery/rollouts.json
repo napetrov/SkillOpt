@@ -1,0 +1,30 @@
+[
+  {
+    "id": "52532",
+    "task_id": "52532",
+    "repeat": 1,
+    "task_type": "coding",
+    "hard": 0,
+    "soft": 0.0,
+    "metrics": {
+      "cost_usd": 0.0032743299999999998,
+      "elapsed_sec": 29.4518,
+      "n_skill_invocations": 0,
+      "total_tokens": 4039
+    }
+  },
+  {
+    "id": "41-47",
+    "task_id": "41-47",
+    "repeat": 1,
+    "task_type": "coding",
+    "hard": 1,
+    "soft": 1.0,
+    "metrics": {
+      "cost_usd": 0.01716084,
+      "elapsed_sec": 111.7497,
+      "n_skill_invocations": 0,
+      "total_tokens": 22115
+    }
+  }
+]

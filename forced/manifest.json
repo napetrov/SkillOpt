@@ -1,0 +1,73 @@
+{
+  "command": [
+    "/Dokimi/.venv/bin/python",
+    "/Dokimi/dokimi/cli.py",
+    "tasks",
+    "run",
+    "--tasks-root",
+    "/panel/tasks",
+    "--tasks",
+    "52532,41-47",
+    "--harness",
+    "docker-claude-skill:/run/skill",
+    "--model",
+    "us.anthropic.claude-haiku-5-5",
+    "--reps",
+    "1",
+    "--out-dir",
+    "/run/trials",
+    "--out",
+    "/run/tasks.json",
+    "--out-md",
+    "/run/tasks.md"
+  ],
+  "cwd": "/Dokimi/dokimi",
+  "timeout_sec": 900,
+  "skillopt_commit": "690585b3eb718eae5e1a1da5d5dcf7fb1d621d56",
+  "dokimi_commit": "3a040c9f14ed0acb5b764e49264f533696316f75",
+  "seed_bundle": "/panel/seed",
+  "seed_bundle_sha256": "6a2718e11916290672ae7d4748235ecd48e353a3853efcfe5ef9e85ff3373d25",
+  "candidate_bundle_sha256": "6a2718e11916290672ae7d4748235ecd48e353a3853efcfe5ef9e85ff3373d25",
+  "body_sha256": "5c49d03008aea2c7151b134da20f2258a746c7323b76f0e49ec2c1ea8c131f26",
+  "skill_md_sha256": "53c7a4ff55b4a327d97c8f0361bdde8161cec074b47223920bcdd54a55c522f2",
+  "task_ids": [
+    "52532",
+    "41-47"
+  ],
+  "phase": "eval",
+  "splits": [
+    "valid_unseen",
+    "valid_unseen"
+  ],
+  "reps": 1,
+  "target_model": "us.anthropic.claude-haiku-5-5",
+  "optimizer_model": "us.openai.gpt-6.2-astra",
+  "harness": "docker-claude-skill:/run/skill",
+  "loading": "forced",
+  "measurements": [
+    {
+      "task": "52532",
+      "repeat": 1,
+      "image_id": "sha256:d0345b0e11713115411e02f0014ccf721e55c6a32804d4615628eeef15c95c3b",
+      "elapsed_sec": 34.9367,
+      "cost_usd": 0.004070155000000001,
+      "n_calls": 8,
+      "cost_known_calls": 1,
+      "total_tokens": 5344,
+      "n_skill_invocations": 1
+    },
+    {
+      "task": "41-47",
+      "repeat": 1,
+      "image_id": "sha256:d0345b0e11713115411e02f0014ccf721e55c6a32804d4615628eeef15c95c3b",
+      "elapsed_sec": 87.0127,
+      "cost_usd": 0.012330255000000002,
+      "n_calls": 11,
+      "cost_known_calls": 1,
+      "total_tokens": 16856,
+      "n_skill_invocations": 1
+    }
+  ],
+  "solver_timeouts": 0,
+  "seed_bundle_sha256_after": "6a2718e11916290672ae7d4748235ecd48e353a3853efcfe5ef9e85ff3373d25"
+}
